@@ -1,0 +1,2 @@
+# minijuegoVR-
+dispositivo y formato
